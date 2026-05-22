@@ -131,8 +131,8 @@ export const RegisterScreen = ({ navigation }) => {
         </View>
 
         <View style={styles.form}>
-            <TextInput style={styles.input} placeholder="E-mail" value={email} onChangeText={setEmail} autoCapitalize="none" />
-            <TextInput style={styles.input} placeholder="Пароль" secureTextEntry value={password} onChangeText={setPassword} />
+            <TextInput style={styles.input} placeholder="E-mail" placeholderTextColor="#888" value={email} onChangeText={setEmail} autoCapitalize="none" />
+            <TextInput style={styles.input} placeholder="Пароль" placeholderTextColor="#888" secureTextEntry value={password} onChangeText={setPassword} />
             
             {!isLoginMode && (
             <TouchableOpacity style={styles.checkboxContainer} onPress={openTerms} activeOpacity={0.7}>
@@ -160,7 +160,7 @@ const styles = StyleSheet.create({
     header: { alignItems: 'center', marginBottom: 40 },
     title: { fontSize: 32, fontWeight: 'bold', color: '#333' },
     form: { backgroundColor: '#fff', padding: 20, borderRadius: 20, elevation: 5 },
-    input: { backgroundColor: '#F5F5F5', padding: 15, borderRadius: 10, marginBottom: 15 },
+    input: { backgroundColor: '#F5F5F5', padding: 15, borderRadius: 10, marginBottom: 15, color: '#000' },
     checkboxContainer: { flexDirection: 'row', alignItems: 'center', marginBottom: 20, paddingRight: 20 },
     checkboxLabel: { marginLeft: 10, color: '#555', fontSize: 14, flexShrink: 1, textDecorationLine: 'underline' },
     button: { backgroundColor: '#4CAF50', padding: 15, borderRadius: 10, alignItems: 'center' },
